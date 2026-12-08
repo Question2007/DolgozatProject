@@ -2,14 +2,14 @@
 {
     public class Dolgozat
     {
-        public List<int> pontok = new List<int>();
+        private List<int> pontok = new List<int>();
 
         public Dolgozat()
         {
             this.pontok = new List<int>();
         }
 
-        public List<int> Pontok { get => pontok; set => pontok = value; }
+        internal List<int> Pontok { get => pontok; set => pontok = value; }
 
 
         public void PontFelvesz(int x)
@@ -151,8 +151,7 @@
                 return true;
             }
             else { 
-                return false; 
-            }
+                return false; }
         }
     }
 }
